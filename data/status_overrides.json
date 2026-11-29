@@ -1503,6 +1503,42 @@
       ],
       "check": "library-match",
       "silent": true
+    },
+    {
+      "id": "Erdos881.erdos_881",
+      "status": "open",
+      "title": "Erdős Problem 881",
+      "summary": "The higher-order case remains open for general minimal additive bases. For exact-summand bases, unboundedly many three-term progression centers of one fixed positive gap suffice for an infinite deletion at order h+1. A separate construction handles carry-free mixed-radix digit bases under explicit digit coverage hypotheses, including binary digits in radix h+1.",
+      "date": "2026-11-29",
+      "sources": [
+        "https://github.com/Toolbloxindex/solved-problems/blob/a25233ecf80aa4a25c1068c628793704c110d0a5/results/erdos881-balanced-deletion/ProgressionDeletion.lean",
+        "https://github.com/Toolbloxindex/solved-problems/blob/a25233ecf80aa4a25c1068c628793704c110d0a5/results/erdos881-mixed-radix/README.md",
+        "https://github.com/Toolbloxindex/solved-problems/blob/a25233ecf80aa4a25c1068c628793704c110d0a5/results/erdos881-digit-deletions/README.md"
+      ]
+    },
+    {
+      "id": "Arxiv.2607.05739.tan_arctan_sum_not_integer",
+      "status": "open",
+      "title": "Integrality of arctangent sums",
+      "summary": "Among indices from 5 through N, the number of possible integral values is O((log N)^(3/4)), sharpening the published logarithmic bound. This estimate permits isolated exceptions. Related work determines the least eventual periods of the signed real coordinate of the Gaussian product. The all-index nonintegrality conjecture remains open.",
+      "date": "2026-11-29",
+      "sources": [
+        "https://arxiv.org/abs/2607.05739",
+        "https://github.com/Toolbloxindex/solved-problems/blob/a25233ecf80aa4a25c1068c628793704c110d0a5/results/sparsity-of-integral-arctangent-sums/IntegralAsymptotic.lean",
+        "https://github.com/Toolbloxindex/solved-problems/blob/a25233ecf80aa4a25c1068c628793704c110d0a5/results/moll-signed-real-periods/README.md"
+      ]
+    },
+    {
+      "id": "arxiv-2512.24221",
+      "status": "open",
+      "title": "Grundy values of Node-Kayles on level-regular trees",
+      "summary": "The tree-only periodicity question remains open. For the separate fixed-host extension in Conjecture 2, the paper allows an arbitrary finite graph. A cyclic host with k identical attached paths has Grundy values 8 and 9 at k = 4j+5 and 4j+7 respectively for every j ≥ 0, ruling out eventual period two on that host.",
+      "date": "2026-11-29",
+      "sources": [
+        "https://arxiv.org/html/2512.24221v2#S4",
+        "https://github.com/Toolbloxindex/solved-problems/blob/a25233ecf80aa4a25c1068c628793704c110d0a5/results/songsuwan-node-kayles-counterexample/PeriodFourProof.lean",
+        "https://github.com/Toolbloxindex/solved-problems/blob/a25233ecf80aa4a25c1068c628793704c110d0a5/results/songsuwan-node-kayles-counterexample/README.md"
+      ]
     }
   ]
 }
